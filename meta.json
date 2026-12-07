@@ -1,0 +1,21 @@
+{
+  "repo": "zeplin-design-handoff-collaboration-setup",
+  "product": "Zeplin Design Handoff Collaboration",
+  "kind": "utility",
+  "install_type": "unaflore",
+  "install_url": "https://unaflore.co",
+  "batch": "git-new-era-unaflore-139",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "zeplin-design-handoff-collaboration",
+    "zeplin-design-handoff-collaboration-windows",
+    "desktop-utility",
+    "windows-tools",
+    "desktop-package",
+    "windows-11",
+    "windows-10"
+  ],
+  "site": "unaflore.co",
+  "product_title": "Zeplin Design Handoff Collaboration Setup"
+}
